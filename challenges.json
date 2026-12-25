@@ -7,18 +7,62 @@
     "levelColor": "easy",
     "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
     "goal": "すべてのコインをとる",
-    "url": "https://arcade.makecode.com/S07237-11178-68975-34117",
+    "url": "https://arcade.makecode.com/#pub:63631-95679-62277-53684",
     "tags": ["基本移動", "サンプル"]
   },
   {
     "id": "easy-02",
     "number": 2,
-    "title": "かべをよけてすすもう（準備中）",
+    "title": "すべてのコインをとろう！"
     "level": "初級",
     "levelColor": "easy",
-    "description": "まがりかどのあるコースで、むきをかえながらコインまでたどりつこう。",
-    "goal": "かべにぶつからずコインをとる",
-    "url": "https://arcade.makecode.com/S07237-11178-68975-34117",
+    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:34313-37823-93140-79786",
+    "tags": ["方向転換", "順次処理"]
+  },
+  {
+    "id": "easy-03",
+    "number": 3,
+    "title": "すべてのコインをとろう！"
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:91738-96627-65622-35614",
+    "tags": ["方向転換", "順次処理"]
+  },
+  {
+    "id": "easy-04",
+    "number": 4,
+    "title": "すべてのコインをとろう！"
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:62550-22379-61017-31511",
+    "tags": ["方向転換", "順次処理"]
+  },
+  {
+    "id": "easy-05",
+    "number": 5,
+    "title": "すべてのコインをとろう！"
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:60982-56801-95137-87198",
+    "tags": ["方向転換", "順次処理"]
+  },
+  {
+    "id": "easy-06",
+    "number": 6,
+    "title": "すべてのコインをとろう！"
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:90486-07173-97474-57415",
     "tags": ["方向転換", "順次処理"]
   },
   {
