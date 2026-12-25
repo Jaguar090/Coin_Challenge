@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MakeCode Arcade コインチャレンジ！</title>
+  <style>
+    :root {
+      --bg-color: #f0f7ff;
+      --card-bg: #ffffff;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --accent: #f59e0b;
+      --text-main: #1e293b;
+      --text-sub: #64748b;
+      --easy-bg: #dcfce7;
+      --easy-text: #166534;
+      --medium-bg: #fef3c7;
+      --medium-text: #92400e;
+      --hard-bg: #fee2e2;
+      --hard-text: #991b1b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+      color: white;
+      text-align: center;
+      padding: 36px 20px 28px;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+    }
+
+    header h1 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+      letter-spacing: 0.03em;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.95;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 28px auto 0;
+      padding: 0 20px;
+    }
+
+    /* フィルターボタン */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .filter-btn {
+      background: white;
+      border: 2px solid #cbd5e1;
+      color: var(--text-main);
+      padding: 8px 18px;
+      border-radius: 9999px;
+      font-size: 0.95rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: white;
+    }
+
+    /* カード一覧 */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+      display: flex;
+      flex-direction: column;
+      border: 2px solid transparent;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      border-color: #93c5fd;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .stage-num {
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: var(--primary);
+      background: #eff6ff;
+      padding: 4px 12px;
+      border-radius: 8px;
+    }
+
+    .level-badge {
+      font-size: 0.85rem;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    .level-easy { background: var(--easy-bg); color: var(--easy-text); }
+    .level-medium { background: var(--medium-bg); color: var(--medium-text); }
+    .level-hard { background: var(--hard-bg); color: var(--hard-text); }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: bold;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .card-desc {
+      font-size: 0.95rem;
+      color: var(--text-sub);
+      margin-bottom: 14px;
+      flex-grow: 1;
+    }
+
+    .card-goal {
+      background: #f8fafc;
+      border-left: 4px solid var(--accent);
+      padding: 8px 12px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      margin-bottom: 14px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      background: #e2e8f0;
+      color: #475569;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .start-btn {
+      display: block;
+      text-align: center;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.05rem;
+      padding: 12px;
+      border-radius: 10px;
+      transition: background 0.2s;
+    }
+
+    .start-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    .error-msg {
+      text-align: center;
+      background: #fee2e2;
+      color: #991b1b;
+      padding: 16px;
+      border-radius: 10px;
+      grid-column: 1 / -1;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      font-size: 0.85rem;
+      color: var(--text-sub);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🪙 MakeCode Arcade コインチャレンジ！</h1>
+    <p>プログラムをくみたてて、コインをゲットしよう！</p>
+  </header>
+
+  <main class="container">
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">すべて</button>
+      <button class="filter-btn" data-filter="easy">初級</button>
+      <button class="filter-btn" data-filter="medium">中級</button>
+      <button class="filter-btn" data-filter="hard">上級</button>
+    </div>
+
+    <div class="grid" id="challengeGrid">
+      <p style="text-align:center; grid-column: 1 / -1;">よみこみちゅう...</p>
+    </div>
+  </main>
+
+  <footer>
+    ※ ボタンを押すと MakeCode Arcade があたらしいタブでひらきます。
+  </footer>
+
+  <script>
+    let allChallenges = [];
+
+    async function loadChallenges() {
+      const grid = document.getElementById('challengeGrid');
+      try {
+        // キャッシュが残って更新が反映されないのを防ぐためタイムスタンプを付与
+        const response = await fetch('challenges.json?t=' + Date.now());
+        if (!response.ok) {
+          throw new Error('challenges.json をよみこめませんでした');
+        }
+        allChallenges = await response.json();
+        renderChallenges('all');
+      } catch (err) {
+        grid.innerHTML = `
+          <div class="error-msg">
+            <strong>もんだいデータのよみこみにしっぱいしました。</strong><br>
+            ローカルのファイルをダブルクリックしてひらいた場合は、ブラウザの制限でJSONがよめません。<br>
+            GitHub Pages などのWebサーバー、または VS Code の Live Server からひらいてください。
+          </div>
+        `;
+        console.error(err);
+      }
+    }
+
+    function renderChallenges(filter) {
+      const grid = document.getElementById('challengeGrid');
+      const filtered = filter === 'all'
+        ? allChallenges
+        : allChallenges.filter(item => item.levelColor === filter);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '<p style="text-align:center; grid-column: 1 / -1;">このレベルのもんだいはまだありません。</p>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const levelClass = `level-${item.levelColor || 'easy'}`;
+        const tagsHtml = (item.tags || [])
+          .map(tag => `<span class="tag">#${escapeHtml(tag)}</span>`)
+          .join('');
+
+        return `
+          <article class="card">
+            <div class="card-header">
+              <span class="stage-num">${escapeHtml(item.level)} ${escapeHtml(String(item.number))}</span>
+              <span class="level-badge ${levelClass}">${escapeHtml(item.level)}</span>
+            </div>
+            <h2 class="card-title">${escapeHtml(item.title)}</h2>
+            <p class="card-desc">${escapeHtml(item.description)}</p>
+            <div class="card-goal">🎯 目標：${escapeHtml(item.goal)}</div>
+            <div class="tags">${tagsHtml}</div>
+            <a class="start-btn" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+              チャレンジする！
+            </a>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    document.getElementById('filterBar').addEventListener('click', (e) => {
+      if (!e.target.classList.contains('filter-btn')) return;
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      e.target.classList.add('active');
+      renderChallenges(e.target.dataset.filter);
+    });
+
+    loadChallenges();
+  </script>
+</body>
+</html>

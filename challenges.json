@@ -1,0 +1,46 @@
+[
+  {
+    "id": "easy-01",
+    "number": 1,
+    "title": "はじめてのコインゲット！",
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/S07237-11178-68975-34117",
+    "tags": ["基本移動", "サンプル"]
+  },
+  {
+    "id": "easy-02",
+    "number": 2,
+    "title": "かべをよけてすすもう（準備中）",
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "まがりかどのあるコースで、むきをかえながらコインまでたどりつこう。",
+    "goal": "かべにぶつからずコインをとる",
+    "url": "https://arcade.makecode.com/S07237-11178-68975-34117",
+    "tags": ["方向転換", "順次処理"]
+  },
+  {
+    "id": "medium-01",
+    "number": 1,
+    "title": "くりかえしでスッキリ！（準備中）",
+    "level": "中級",
+    "levelColor": "medium",
+    "description": "おなじうごきを「くりかえし（ループ）」ブロックでまとめて、みじかいプログラムにしよう。",
+    "goal": "ブロック数をへらしてクリア",
+    "url": "https://arcade.makecode.com/S07237-11178-68975-34117",
+    "tags": ["くりかえし", "ループ"]
+  },
+  {
+    "id": "hard-01",
+    "number": 1,
+    "title": "じょうけんをつかおう（準備中）",
+    "level": "上級",
+    "levelColor": "hard",
+    "description": "かべがあるかどうかをしらべて、じぶんでみちをえらぶプログラムをつくろう。",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/S07237-11178-68975-34117",
+    "tags": ["条件分岐", "もし〜なら"]
+  }
+]
