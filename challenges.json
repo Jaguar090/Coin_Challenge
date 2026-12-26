@@ -5,86 +5,152 @@
     "title": "はじめてのコインゲット！",
     "level": "初級",
     "levelColor": "easy",
-    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "description": "おいてあるブロックだけをつかって、プレイヤーをうごかし、コインをとってみよう！",
     "goal": "すべてのコインをとる",
     "url": "https://arcade.makecode.com/#pub:63631-95679-62277-53684",
-    "tags": ["基本移動", "サンプル"]
+    "tags": [ "ブロックのつかいかた","きほんいどう"]
   },
   {
     "id": "easy-02",
     "number": 2,
-    "title": "すべてのコインをとろう！",
+    "title": "いろいろなブロックをつかおう！",
     "level": "初級",
     "levelColor": "easy",
-    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "description": "ほうこうをかえながら、コインをとろう！",
     "goal": "すべてのコインをとる",
     "url": "https://arcade.makecode.com/#pub:34313-37823-93140-79786",
-    "tags": ["方向転換", "順次処理"]
+    "tags": ["ほうこうてんかん"]
   },
   {
     "id": "easy-03",
     "number": 3,
-    "title": "すべてのコインをとろう！",
+    "title": "くりかえしブロックをつかおう！",
     "level": "初級",
     "levelColor": "easy",
-    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "description": "くりかえしブロックをつかおう！キーボードでくりかえすかいすうをいれよう！",
     "goal": "すべてのコインをとる",
     "url": "https://arcade.makecode.com/#pub:91738-96627-65622-35614",
-    "tags": ["方向転換", "順次処理"]
+    "tags": ["くりかえし"]
   },
   {
     "id": "easy-04",
     "number": 4,
-    "title": "すべてのコインをとろう！",
+    "title": "いろいろなブロックをくみあわせよう！",
     "level": "初級",
     "levelColor": "easy",
-    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "description": "おいてあるブロックをうまくつかって、コインをとろう！",
     "goal": "すべてのコインをとる",
     "url": "https://arcade.makecode.com/#pub:62550-22379-61017-31511",
-    "tags": ["方向転換", "順次処理"]
+    "tags": ["くりかえし","アルゴリズム"]
   },
   {
     "id": "easy-05",
     "number": 5,
-    "title": "すべてのコインをとろう！",
+    "title": "くりかえしブロックをかさねよう！",
     "level": "初級",
     "levelColor": "easy",
-    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "description": "くりかえしブロックを２じゅうにかさねて、コインをとろう！",
     "goal": "すべてのコインをとる",
     "url": "https://arcade.makecode.com/#pub:60982-56801-95137-87198",
-    "tags": ["方向転換", "順次処理"]
+    "tags": ["くりかえし","アルゴリズム"]
   },
   {
     "id": "easy-06",
     "number": 6,
-    "title": "すべてのコインをとろう！",
+    "title": "いろいろなブロックをくみあわせよう！",
     "level": "初級",
     "levelColor": "easy",
-    "description": "カスタムブロックをつかって、プレイヤーをうごかし、マップにあるコインをとってみよう！",
+    "description": "おいてあるブロックをうまくつかって、コインをとろう！",
     "goal": "すべてのコインをとる",
     "url": "https://arcade.makecode.com/#pub:90486-07173-97474-57415",
-    "tags": ["方向転換", "順次処理"]
+    "tags": ["くりかえし","アルゴリズム"]
+  },
+  {
+    "id": "easy-07",
+    "number": 7,
+    "title": "いろいろなブロックをくみあわせよう！",
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "おいてあるブロックをうまくつかって、コインをとろう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:87000-60249-71107-69533",
+    "tags": ["くりかえし","アルゴリズム"]
+  },
+  {
+    "id": "easy-08",
+    "number": 8,
+    "title": "いろいろなブロックをくみあわせよう！",
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "おいてあるブロックをうまくつかって、コインをとろう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:96867-31931-77825-39488",
+    "tags": ["くりかえし","アルゴリズム"]
+  },
+  {
+    "id": "easy-09",
+    "number": 9,
+    "title": "いろいろなブロックをくみあわせよう！",
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "おいてあるブロックをうまくつかって、コインをとろう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:26188-13197-67120-85009",
+    "tags": ["くりかえし","アルゴリズム"]
+  },
+  {
+    "id": "easy-10",
+    "number": 10,
+    "title": "いろいろなブロックをくみあわせよう！",
+    "level": "初級",
+    "levelColor": "easy",
+    "description": "おいてあるブロックをうまくつかって、コインをとろう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:69198-13111-77040-62975",
+    "tags": ["くりかえし","アルゴリズム"]
   },
   {
     "id": "medium-01",
     "number": 1,
-    "title": "くりかえしでスッキリ！（準備中）",
+    "title": "いろいろなくりかえしをつかおう！",
     "level": "中級",
     "levelColor": "medium",
-    "description": "おなじうごきを「くりかえし（ループ）」ブロックでまとめて、みじかいプログラムにしよう。",
-    "goal": "ブロック数をへらしてクリア",
-    "url": "https://arcade.makecode.com/S07237-11178-68975-34117",
-    "tags": ["くりかえし", "ループ"]
+    "description": "いろいろなくりかえしブロックのつかいかたをためそう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:17752-47311-94739-77328",
+    "tags": ["いろいろなくりかえし"]
+  },
+  {
+    "id": "medium-02",
+    "number": 2,
+    "title": "いろいろなくりかえしをつかおう！",
+    "level": "中級",
+    "levelColor": "medium",
+    "description": "いろいろなくりかえしブロックのつかいかたをためそう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:02740-75086-00961-49072",
+    "tags": ["いろいろなくりかえし","アルゴリズム"]
+  },
+  {
+    "id": "medium-03",
+    "number": 3,
+    "title": "いろいろなくりかえしをつかおう！",
+    "level": "中級",
+    "levelColor": "medium",
+    "description": "くりかえしと、じょうけんぶんき（もし〜なら）をくみあわせよう！",
+    "goal": "すべてのコインをとる",
+    "url": "https://arcade.makecode.com/#pub:18942-72449-31634-15415",
+    "tags": ["いろいろなくりかえし","じょうけんぶんき"]
   },
   {
     "id": "hard-01",
     "number": 1,
-    "title": "じょうけんをつかおう（準備中）",
+    "title": "（準備中）",
     "level": "上級",
     "levelColor": "hard",
-    "description": "かべがあるかどうかをしらべて、じぶんでみちをえらぶプログラムをつくろう。",
+    "description": "",
     "goal": "すべてのコインをとる",
-    "url": "https://arcade.makecode.com/S07237-11178-68975-34117",
-    "tags": ["条件分岐", "もし〜なら"]
+    "url": "",
+    "tags": []
   }
 ]
